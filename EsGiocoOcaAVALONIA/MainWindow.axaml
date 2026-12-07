@@ -1,0 +1,42 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="EsGiocoOcaAVALONIA.MainWindow"
+        Title="EsGiocoOcaAVALONIA"
+        RequestedThemeVariant="Light"
+        WindowStartupLocation="CenterScreen"
+        WindowState="Maximized"
+        MinWidth="1100"
+        MinHeight="850">
+        
+        <ScrollViewer>
+                <DockPanel>
+                        <TextBlock Margin="10" FontWeight="Bold" FontSize="24" DockPanel.Dock="Top"
+                                   HorizontalAlignment="Center" Text="GIOCO DELL'OCA"/>
+
+                        <StackPanel Name="stcInserimento" DockPanel.Dock="Left" Margin="10" Spacing="8" Width="200">
+                                <TextBlock FontSize="14" Text="SCRIVI IL TUO NOME"/>
+                                <TextBox Name="txtNome" PlaceholderText="Nome giocatore"/>
+                                <Button Name="btnAggiungiGiocatore" Padding="16,8" Click="BtnAggiungiGiocatore_OnClick"
+                                        HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" Content="AGGIUNGI"/>
+                                <Button Name="btnIniziaPartita" Padding="16,8" Click="BtnIniziaPartita_OnClick"
+                                        HorizontalAlignment="Stretch" HorizontalContentAlignment="Center"
+                                        Background="LimeGreen" Foreground="White" Content="INIZIA PARTITA"/>
+                        </StackPanel>
+
+                        <TextBlock DockPanel.Dock="Bottom" Name="txtGiocatori" Margin="10" FontWeight="SemiBold"/>
+
+                        <Border Name="brdTabellone" Width="640" Height="640" DockPanel.Dock="Left"
+                                Margin="10" BorderBrush="Black" BorderThickness="2" CornerRadius="4"/>
+
+                        <Button Name="btnTurno" DockPanel.Dock="Top" Margin="10" Padding="16,10" FontSize="16"
+                                HorizontalAlignment="Stretch" HorizontalContentAlignment="Center"
+                                Click="BtnTurno_OnClick" Content="LANCIA DADI"/>
+
+                        <TextBlock Name="txtMessaggio" Margin="10" FontSize="14" TextWrapping="Wrap"/>
+                </DockPanel>
+                
+        </ScrollViewer>
+</Window>
