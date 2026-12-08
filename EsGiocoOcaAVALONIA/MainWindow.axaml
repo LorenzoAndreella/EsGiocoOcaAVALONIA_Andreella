@@ -7,9 +7,9 @@
         Title="EsGiocoOcaAVALONIA"
         RequestedThemeVariant="Light"
         WindowStartupLocation="CenterScreen"
-        WindowState="Maximized"
-        MinWidth="1100"
-        MinHeight="850">
+        WindowState="FullScreen"
+        MinWidth="1300"
+        MinHeight="900">
         
         <ScrollViewer>
                 <DockPanel>
@@ -28,8 +28,8 @@
 
                         <TextBlock DockPanel.Dock="Bottom" Name="txtGiocatori" Margin="10" FontWeight="SemiBold"/>
 
-                        <Border Name="brdTabellone" Width="640" Height="640" DockPanel.Dock="Left"
-                                Margin="10" BorderBrush="Black" BorderThickness="2" CornerRadius="4"/>
+                        <Border Name="brdTabellone" Width="800" Height="800" DockPanel.Dock="Left"
+                                Margin="10" BorderBrush="Black" BorderThickness="3" CornerRadius="6"/>
 
                         <Button Name="btnTurno" DockPanel.Dock="Top" Margin="10" Padding="16,10" FontSize="16"
                                 HorizontalAlignment="Stretch" HorizontalContentAlignment="Center"
