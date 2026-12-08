@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EsGiocoOcaAVALONIA")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+68672b93e8400c104b09d7264efde4c6b2de4069")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5c0aa73cd3081f95357f161c6c4b09298696bd7e")]
 [assembly: System.Reflection.AssemblyProductAttribute("EsGiocoOcaAVALONIA")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EsGiocoOcaAVALONIA")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

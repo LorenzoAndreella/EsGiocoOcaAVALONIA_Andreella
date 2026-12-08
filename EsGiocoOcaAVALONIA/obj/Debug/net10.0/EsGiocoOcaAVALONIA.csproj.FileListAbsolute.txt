@@ -89,3 +89,4 @@
 /Users/lorenzoandreella/RiderProjects/EsGiocoOcaAVALONIA/EsGiocoOcaAVALONIA/obj/Debug/net10.0/EsGiocoOcaAVALONIA.pdb
 /Users/lorenzoandreella/RiderProjects/EsGiocoOcaAVALONIA/EsGiocoOcaAVALONIA/obj/Debug/net10.0/EsGiocoOcaAVALONIA.genruntimeconfig.cache
 /Users/lorenzoandreella/RiderProjects/EsGiocoOcaAVALONIA/EsGiocoOcaAVALONIA/obj/Debug/net10.0/ref/EsGiocoOcaAVALONIA.dll
+/Users/lorenzoandreella/RiderProjects/EsGiocoOcaAVALONIA/EsGiocoOcaAVALONIA/obj/Debug/net10.0/EsGiocoOcaAVALONIA.sourcelink.json

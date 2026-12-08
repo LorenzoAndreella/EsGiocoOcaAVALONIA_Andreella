@@ -136,7 +136,6 @@ public partial class MainWindow : Window
             {
                 BorderThickness = new Thickness(1),
                 BorderBrush = Brushes.Black,
-                Background = Colore(tipo),
                 Child = casella
             };
             
@@ -168,23 +167,7 @@ public partial class MainWindow : Window
             blocco.IsVisible = true;
         }
     }
-    
-    private static IBrush Colore(ETipoCasella tipo)
-    {
-        switch (tipo)
-        {
-            case ETipoCasella.Normale: return Brushes.White;
-            case ETipoCasella.Oca: return Brushes.LightBlue;
-            case ETipoCasella.Ponte: return Brushes.LightGreen;
-            case ETipoCasella.Casa: return Brushes.LightYellow;
-            case ETipoCasella.Prigione: return Brushes.LightCoral;
-            case ETipoCasella.Labirinto: return Brushes.LightGray;
-            case ETipoCasella.Scheletro: return Brushes.LightPink;
-            default: return Brushes.White;
-        }
-    }
-    
-    private static string Etichetta(ETipoCasella tipo)
+    private string Etichetta(ETipoCasella tipo)
     {
         switch (tipo)
         {
@@ -203,7 +186,7 @@ public partial class MainWindow : Window
     {
         foreach (var tipo in Enum.GetValues<ETipoCasella>())
         {
-            string percorso = System.IO.Path.Combine(AppContext.BaseDirectory, tipo.ToString().ToLower() + ".jpeg");
+            string percorso = Path.Combine(AppContext.BaseDirectory, tipo.ToString().ToLower() + ".jpeg");
             if (File.Exists(percorso))
             {
                 try
@@ -216,7 +199,7 @@ public partial class MainWindow : Window
                 }
             }
         }
-        string percorsoVittoria = System.IO.Path.Combine(AppContext.BaseDirectory, "vittoria.jpeg");
+        string percorsoVittoria = Path.Combine(AppContext.BaseDirectory, "vittoria.jpeg");
         if (File.Exists(percorsoVittoria))
         {
             immagineVittoria = new Bitmap(percorsoVittoria);
